@@ -1,0 +1,5 @@
+# Indego's public trip files (download from rideindego.com/about/data) and generated tables
+data/
+outputs/
+__pycache__/
+*.pptx
